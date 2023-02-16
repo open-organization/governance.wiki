@@ -18,7 +18,6 @@ A list of [project contributors is available on GitHub](https://github.com/orgs/
 | [Heather Leson](https://github.com/heatherleson) | International Federation of Red Cross and Red Crescent Societies | Heather Leson is the Data Literacy Lead at International Federation of Red Cross and Red Crescent Societies supporting 191 National Societies and 11.6 million volunteers. | Open communities, open principles in humanitarian organizations | January 2019 |
 | [Ron McFarland](https://github.com/RonMcFarland) | Isuzu Motors (retired) | Ron McFarland has been working in Japan for 40 years, and he's spent more than 30 of them in international sales, sales management training, and expanding sales worldwide. | Building trustful teams | June 2016 |
 | [Allison Matlack](https://github.com/amatlack) | Red Hat | Allison Matlack is a Returned Peace Corps Volunteer turned Principal Product Communications Strategist at Red Hat who is known for her enthusiastic speaking style and passion for helping leaders inspire their teams. | Open leadership and management, owning your career in an open organization | July 2016 |
-| [Jonas Rosland](https://github.com/jonasrosland) | VMware | Jonas Rosland is a community builder, open source advocate, blogger, author, and speaker at many open source focused events. | Building community, coordinating dispersed teams | January 2018 |
 | [Jimmy Sjölund](https://github.com/jimmysjolund) | Red Hat | Jimmy Sjölund is a Principal Agile Practitioner at Red Hat, focusing on organisation transformation and team excellence while exploring agile and lean workflows. He is a visualisation enthusiast and an Open Organization Ambassador. | Agile/lean workflows, visualization methodologies, open meetings | July 2017 |
 | [Ben Owens](https://github.com/engineerteacher) | Open Way PBL | Ben Owens is a freelance education innovator and strategist with Open Way PBL, LLC and the co-author of _Open Up, Education! How Open Way Learning Can Transform Schools._ | Open education, schools as open organizations | December 2018 |
 
@@ -33,6 +32,7 @@ A list of [project contributors is available on GitHub](https://github.com/orgs/
 | [Jen Kelchner](https://github.com/jenkelchner) |
 | [Robin Muilwijk](https://github.com/robinmuilwijk) |
 | [Angela Robertston](https://github.com/arob98) |
+| [Jonas Rosland](https://github.com/jonasrosland) |
 | [Chad Whitacre](https://github.com/chadwhitacre) |
 | [Huiren Woo](https://github.com/GIANTCRAB) |
 
