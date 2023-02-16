@@ -8,7 +8,6 @@ A list of [project contributors is available on GitHub](https://github.com/orgs/
 
 | Member | Organization | About | Areas of Expertise | Joined |
 | ------ | ------------ | ----- | ------------------ | ------ |
-| [Lauri Apple](https://github.com/LappleApple) |  | Lauri Apple is the creator of both the Awesome Leadership and Management List and Feedmereadmes. | Open leadership, documentation, building agile teams | February 2017 |
 | [Bryan Behrenshausen](https://github.com//semioticrobotic) | Red Hat | Bryan Behrenshausen is a community architect in the Open Source Program Office at Red Hat, where he supports upstream open source projects and develops learning materials on open source, open culture, and open organizations. | Building community, open governance models, open documentation and knowledge-sharing practices | [November 2020](https://github.com/open-organization/governance/issues/11#issuecomment-677825484) |
 | [Ben Cotton](https://github.com/funnelfiasco) | Red Hat | Ben Cotton works as the Fedora Program Manager at Red Hat. He co-founded a local open source meetup group, and is a member of the Open Source Initiative and a supporter of Software Freedom Conservancy. | Open leadership, communities | February 2019 |
 | [Rebecca Fernandez](https://github.com/ruhbehka) | Red Hat | Rebecca Fernandez is a Principal Program Manager at Red Hat, leading projects to help the company scale its open culture. She's an Open Organization Ambassador, contributed to The Open Organization book, and maintains the Open Decision Framework. She is interested in the intersection of open source principles and practices, and how they can transform organizations for the better. | Scaling open principles and practices in the enterprise, making open decisions | September 2015 |
@@ -27,6 +26,7 @@ A list of [project contributors is available on GitHub](https://github.com/orgs/
 
 | Member |
 | ------ |
+| [Lauri Apple](https://github.com/LappleApple) |
 | [Jono Bacon](https://github.com/jonobacon) |
 | Michael Doyle |
 | [Philip Foster](https://github.com/maximumchange) |
